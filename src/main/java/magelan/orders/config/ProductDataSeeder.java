@@ -665,6 +665,17 @@ public class ProductDataSeeder implements CommandLineRunner {
                 null,
                 22
         );
+        saveIfMissing(
+                "Жабешки бутчета / Frog legs",
+                "150 г / 150 g",
+                "8.50",
+                ProductCategory.HOT_APPETIZER,
+                5,
+                "Топли предястия / Hot appetizers",
+                null,
+                null,
+                23
+        );
 
         // 6. MEZE
         saveIfMissing(
@@ -1232,7 +1243,7 @@ public class ProductDataSeeder implements CommandLineRunner {
         saveIfMissing(
                 "„Козел тъмно“ (кен) / \"Kozel dark\" (can)",
                 "500 мл / 500 ml",
-                "3.10",
+                "3.50",
                 ProductCategory.DRINK,
                 9,
                 "Напитки / Drinks",
@@ -1252,6 +1263,17 @@ public class ProductDataSeeder implements CommandLineRunner {
                 11
         );
         saveIfMissing(
+                "„Iron Maiden“ / \"Iron Maiden\"",
+                "500 мл / 500 ml",
+                "4.50",
+                ProductCategory.DRINK,
+                9,
+                "Напитки / Drinks",
+                3,
+                "Бира / Beer",
+                12
+        );
+        saveIfMissing(
                 "„Цар“ / \"Tsar\"",
                 "250 мл / 250 ml",
                 "1.40",
@@ -1260,7 +1282,7 @@ public class ProductDataSeeder implements CommandLineRunner {
                 "Напитки / Drinks",
                 3,
                 "Бира / Beer",
-                12
+                13
         );
 
         saveIfMissing(
