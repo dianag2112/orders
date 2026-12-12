@@ -633,7 +633,7 @@ public class ProductDataSeeder implements CommandLineRunner {
                 19
         );
         saveIfMissing(
-                "Телешка глава / Beef head meat (Hot appetizers)",
+                "Телешка глава / Beef head meat",
                 "150 г / 150 g",
                 "6.20",
                 ProductCategory.HOT_APPETIZER,
@@ -644,7 +644,7 @@ public class ProductDataSeeder implements CommandLineRunner {
                 20
         );
         saveIfMissing(
-                "Пържени кюфтенца / Fried meatballs (Hot appetizers)",
+                "Пържени кюфтенца / Fried meatballs",
                 "200 г / 200 g",
                 "3.60",
                 ProductCategory.HOT_APPETIZER,
@@ -655,7 +655,7 @@ public class ProductDataSeeder implements CommandLineRunner {
                 21
         );
         saveIfMissing(
-                "Горски гъби микс / Wild mushroom mix (Hot appetizers)",
+                "Горски гъби микс / Wild mushroom mix",
                 "300 г / 300 g",
                 "4.80",
                 ProductCategory.HOT_APPETIZER,
